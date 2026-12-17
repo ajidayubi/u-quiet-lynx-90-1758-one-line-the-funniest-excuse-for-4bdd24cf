@@ -10,7 +10,7 @@ ENTRY = (
 
 
 def main() -> None:
-    # Gate: UTF-8 text of 1 to 140 characters, a single line.
+    # Gate: a single line of 1 to 140 UTF-8 characters.
     assert 1 <= len(ENTRY) <= 140
     assert "\n" not in ENTRY
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
